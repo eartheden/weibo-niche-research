@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1024px; height:1024px; background:#F5EDE0; overflow:hidden; }
+  body { position:relative; font-family:'Helvetica Neue','PingFang SC',Arial,sans-serif; }
+  .grid { position:absolute; inset:0;
+    background-image:
+      linear-gradient(rgba(23,24,28,0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(23,24,28,0.045) 1px, transparent 1px);
+    background-size:64px 64px; }
+  .m { position:absolute; left:0; right:0; top:96px; text-align:center;
+       font-size:610px; line-height:1; font-weight:900; color:#17181C;
+       letter-spacing:-18px; font-family:'Helvetica Neue',Arial,sans-serif; }
+  .bars { position:absolute; left:50%; bottom:150px; transform:translateX(-50%);
+          display:flex; align-items:flex-end; gap:26px; height:150px; }
+  .bars i { display:block; width:64px; background:#E2542C; }
+  .bars i:nth-child(1){ height:38px; }
+  .bars i:nth-child(2){ height:82px; }
+  .bars i:nth-child(3){ height:132px; }
+  .bars i:nth-child(4){ height:150px; width:0; background:transparent; position:relative; }
+  .bars i:nth-child(4):after { content:''; position:absolute; left:-10px; bottom:58px;
+    border-left:30px solid #E2542C; border-top:26px solid transparent; border-bottom:26px solid transparent; }
+  .dot { position:absolute; right:160px; top:160px; width:74px; height:74px; border-radius:50%; background:#E2542C; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="m">M</div>
+  <div class="bars"><i></i><i></i><i></i><i></i></div>
+  <div class="dot"></div>
+</body>
+</html>
