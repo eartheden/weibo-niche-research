@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>专项附加扣除确认</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body {
+    background:#F5EDE0; color:#17181C;
+    font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+    padding:56px 72px 44px; position:relative; overflow:hidden;
+    display:flex; flex-direction:column;
+    -webkit-font-smoothing:antialiased;
+  }
+  .grid { position:absolute; inset:0;
+    background-image:
+      linear-gradient(rgba(23,24,28,.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(23,24,28,.04) 1px, transparent 1px);
+    background-size:54px 54px; pointer-events:none; }
+  .mono { font-family:'SF Mono','Menlo',monospace; }
+  .top { position:relative; z-index:1; display:flex; justify-content:space-between; align-items:baseline;
+         font-size:22px; letter-spacing:2px; color:#5F5A50; padding-bottom:20px; border-bottom:2px solid #17181C; }
+  .top b { color:#17181C; font-weight:800; letter-spacing:3px; }
+  .top .acc { color:#E2542C; }
+  .kicker { position:relative; z-index:1; margin-top:30px; align-self:flex-start;
+            background:#E2542C; color:#F5EDE0; font-size:23px; font-weight:700; letter-spacing:3px; padding:7px 17px; }
+  h1 { position:relative; z-index:1; margin-top:18px; font-size:106px; line-height:1.05; font-weight:900; letter-spacing:-3px; }
+  h1 .acc { color:#E2542C; }
+  .sub { position:relative; z-index:1; margin-top:12px; font-size:30px; color:#5F5A50; letter-spacing:.5px; }
+  .sub b { color:#17181C; font-weight:700; }
+
+  .how { position:relative; z-index:1; margin-top:18px; background:#17181C; color:#F5EDE0; padding:16px 26px 15px; display:flex; align-items:flex-start; gap:22px; }
+  .how .lab { font-family:'SF Mono','Menlo',monospace; font-size:20px; letter-spacing:2px; color:#E2542C; font-weight:700; white-space:nowrap; padding-top:8px; }
+  .how .steps { font-size:25px; line-height:1.62; font-weight:500; letter-spacing:.3px; }
+  .how .steps b { color:#E2542C; font-weight:800; }
+
+  .list { position:relative; z-index:1; margin-top:14px; }
+  .item { display:flex; align-items:baseline; gap:18px; padding:15px 0 13px; border-bottom:1px solid rgba(23,24,28,.2); }
+  .item:first-child { border-top:1px solid rgba(23,24,28,.2); }
+  .name { width:300px; flex:none; font-size:32px; font-weight:800; letter-spacing:.3px; }
+  .amt { width:252px; flex:none; font-family:'SF Mono','Menlo',monospace; font-size:26px; font-weight:700; color:#E2542C; letter-spacing:-.5px; }
+  .cond { flex:1; font-size:22px; color:#3B3A36; line-height:1.32; }
+
+  .warn { position:relative; z-index:1; margin-top:16px; font-size:23px; color:#3B3A36; }
+  .warn b { color:#E2542C; font-weight:800; }
+
+  .bottom { position:relative; z-index:1; margin-top:auto; padding-top:16px; border-top:2px solid #17181C;
+            display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:27px; font-weight:800; }
+  .ask .opts { margin-top:8px; font-size:23px; font-weight:500; color:#5F5A50; }
+  .ask .opts b { color:#E2542C; font-weight:800; }
+  .foot { text-align:right; font-size:19px; color:#5F5A50; line-height:1.55; letter-spacing:.5px; }
+  .foot b { color:#17181C; font-weight:800; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+
+  <div class="top">
+    <div><b>阿麦的职场笔记</b>　<span class="acc">/</span>　工资袋</div>
+    <div class="mono">NO.02 · 2026.12</div>
+  </div>
+
+  <div class="kicker">12 月 31 日截止 · 10 分钟</div>
+
+  <h1>明年工资里<br>少扣的<span class="acc">几百块</span></h1>
+
+  <div class="sub">就靠这一步：<b>确认下一年度的「专项附加扣除」</b>。</div>
+
+  <div class="how">
+    <div class="lab">3 步搞定</div>
+    <div class="steps"><b>①</b> 打开「个人所得税」App<br><b>②</b> 首页「专项附加扣除」→ 确认下一年度<br><b>③</b> 一键带入 → 有变化就改 → 提交</div>
+  </div>
+
+  <div class="list">
+    <div class="item">
+      <div class="name">婴幼儿照护</div>
+      <div class="amt">2000/月/每孩</div>
+      <div class="cond">宝宝未满 3 周岁</div>
+    </div>
+    <div class="item">
+      <div class="name">子女教育</div>
+      <div class="amt">2000/月/每孩</div>
+      <div class="cond">年满 3 岁至博士阶段</div>
+    </div>
+    <div class="item">
+      <div class="name">继续教育</div>
+      <div class="amt">400/月 或 3600/年</div>
+      <div class="cond">学历 400/月；拿证当年 3600</div>
+    </div>
+    <div class="item">
+      <div class="name">住房贷款利息</div>
+      <div class="amt">1000/月</div>
+      <div class="cond">首套房贷，最长 240 个月</div>
+    </div>
+    <div class="item">
+      <div class="name">住房租金</div>
+      <div class="amt">1500/1100/800</div>
+      <div class="cond">按城市分档；房贷利息二选一</div>
+    </div>
+    <div class="item">
+      <div class="name">赡养老人</div>
+      <div class="amt">3000/月（独生）</div>
+      <div class="cond">父母满 60 岁；非独生 ≤1500/人</div>
+    </div>
+    <div class="item">
+      <div class="name">大病医疗</div>
+      <div class="amt">最高 80000/年</div>
+      <div class="cond">自付超 1.5 万部分，次年汇算办</div>
+    </div>
+  </div>
+
+  <div class="warn">今年<b>换过租房、生娃、开始还房贷、父母刚满 60</b> 的，先修改再提交。</div>
+
+  <div class="bottom">
+    <div class="ask">
+      你今年有变化吗？
+      <div class="opts"><b>A</b> 换租房/搬家　<b>B</b> 有娃/孩子升学　<b>C</b> 房贷/父母满 60　<b>D</b> 没变</div>
+    </div>
+    <div class="foot">具体以当地税务口径为准<br><b>阿麦 · 每年 12 月确认一次</b></div>
+  </div>
+</body>
+</html>
