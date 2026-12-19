@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>L6 大字报整幅 · 周一先做前2小时</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background:#E2542C; color:#17181C; font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+         padding:52px 64px 44px; position:relative; overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .mono { font-family:'SF Mono','Menlo',monospace; }
+  .bigcircle { position:absolute; right:-160px; bottom:48px; right:-200px; width:440px; height:440px; border-radius:50%; border:5px solid rgba(23,24,28,.14); pointer-events:none; }
+  .top { position:relative; display:flex; justify-content:space-between; align-items:baseline; font-size:22px; letter-spacing:2px; color:#17181C; padding-bottom:16px; border-bottom:2px solid #17181C; }
+  .top b { font-weight:800; letter-spacing:3px; }
+  .kicker { position:relative; margin-top:30px; align-self:flex-start; background:#17181C; color:#F5EDE0; font-size:22px; font-weight:700; letter-spacing:3px; padding:7px 16px; }
+
+  h1 { position:relative; margin-top:16px; font-size:118px; line-height:1.0; font-weight:900; letter-spacing:-5px; }
+  h1 .hl { color:#F5EDE0; }
+
+  .list { position:relative; margin-top:30px; }
+  .line { background:#F5EDE0; border:2px solid #17181C; padding:15px 24px; margin-bottom:12px; display:flex; align-items:baseline; gap:20px; }
+  .line .no { font-family:'SF Mono','Menlo',monospace; font-size:24px; font-weight:700; color:#E2542C; flex:none; }
+  .line .tx { font-size:28px; font-weight:700; line-height:1.32; }
+  .line .tx b { font-weight:900; border-bottom:4px solid #E2542C; }
+
+  .bottom { position:relative; margin-top:auto; padding-top:18px; border-top:2px solid #17181C; display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:29px; font-weight:900; }
+  .ask .opts { margin-top:10px; font-size:25px; font-weight:600; letter-spacing:.5px; }
+  .ask .opts b { font-weight:900; text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:3px; }
+  .foot { text-align:right; font-size:20px; font-weight:600; line-height:1.6; letter-spacing:1px; }
+  .foot b { font-weight:900; }
+</style>
+</head>
+<body>
+  <div class="bigcircle"></div>
+
+  <div class="top">
+    <div><b>阿麦的职场笔记</b>　/　办公室生存 · 周末嘴替</div>
+    <div class="mono">NO.04 · 2026.12</div>
+  </div>
+
+  <div class="kicker">周日晚上 · 10 分钟</div>
+  <h1>周一<br>别想整周<br>先干<span class="hl">2 小时</span></h1>
+
+  <div class="list">
+    <div class="line"><div class="no">01</div><div class="tx">今晚只写周一<b>必须做的 3 件事</b>，多一件都不写。</div></div>
+    <div class="line"><div class="no">02</div><div class="tx">把最不想干的那件放<b>第一个</b>，早上先干掉它。</div></div>
+    <div class="line"><div class="no">03</div><div class="tx">现在只准备明天的衣服和早饭，别想整周。</div></div>
+    <div class="line"><div class="no">04</div><div class="tx">关掉工作群提醒，<b>明天 9 点再看</b>。</div></div>
+  </div>
+
+  <div class="bottom">
+    <div class="ask">
+      你周日几点开始焦虑？
+      <div class="opts"><b>A</b> 中午　<b>B</b> 晚上　<b>C</b> 周一早上　<b>D</b> 不焦虑</div>
+    </div>
+    <div class="foot">转给那个周日就开始叹气的同事<br><b>先干两小时 · 阿麦</b></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>L4 时间轴 · 30 分钟挂二手</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background:#F5EDE0; color:#17181C; font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+         padding:56px 72px 44px; position:relative; overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .mono { font-family:'SF Mono','Menlo',monospace; }
+  .stripe { position:absolute; left:0; top:0; bottom:0; width:18px; background:#E2542C; }
+  .top { display:flex; justify-content:space-between; align-items:baseline; font-size:22px; letter-spacing:2px; color:#5F5A50; padding-bottom:18px; border-bottom:2px solid #17181C; }
+  .top b { color:#17181C; font-weight:800; letter-spacing:3px; }
+  .top .acc { color:#E2542C; }
+
+  .head { margin-top:26px; }
+  .kicker { display:inline-block; font-family:'SF Mono','Menlo',monospace; font-size:22px; font-weight:700; letter-spacing:2px; color:#17181C; border:2px solid #17181C; padding:6px 14px; }
+  h1 { margin-top:14px; font-size:104px; line-height:1.02; font-weight:900; letter-spacing:-3px; }
+  h1 .acc { color:#E2542C; }
+  .sub { margin-top:10px; font-size:28px; color:#5F5A50; }
+  .sub b { color:#17181C; font-weight:700; }
+
+  .list { position:relative; margin-top:26px; padding-left:188px; }
+  .rail { position:absolute; left:158px; top:12px; bottom:12px; width:3px; background:rgba(23,24,28,.25); }
+  .step { position:relative; padding:0 0 40px 34px; }
+  .step:last-child { padding-bottom:0; }
+  .step::before { content:''; position:absolute; left:-8px; top:14px; width:19px; height:19px; border-radius:50%; background:#E2542C; box-shadow:0 0 0 5px #F5EDE0; }
+  .clock { position:absolute; left:-188px; top:6px; width:140px; text-align:right; font-family:'SF Mono','Menlo',monospace; font-size:27px; font-weight:700; color:#E2542C; letter-spacing:-.5px; }
+  .clock small { display:block; font-size:17px; font-weight:600; color:#7A7266; letter-spacing:1px; margin-top:2px; }
+  .name { font-size:35px; font-weight:800; letter-spacing:.5px; display:flex; align-items:baseline; gap:14px; }
+  .name small { font-family:'SF Mono','Menlo',monospace; font-size:19px; font-weight:600; color:#E2542C; letter-spacing:1px; }
+  .desc { margin-top:6px; font-size:25px; line-height:1.42; color:#3B3A36; }
+  .desc b { color:#17181C; font-weight:800; }
+
+  .note { margin-top:24px; padding:16px 22px; background:#17181C; color:#F5EDE0; font-size:24px; line-height:1.45; }
+  .note b { color:#FF8A5C; font-weight:800; }
+
+  .bottom { margin-top:auto; padding-top:18px; border-top:2px solid #17181C; display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:28px; font-weight:800; }
+  .ask .opts { margin-top:10px; font-size:25px; font-weight:500; color:#5F5A50; letter-spacing:.5px; }
+  .ask .opts b { color:#E2542C; font-weight:800; }
+  .foot { text-align:right; font-size:20px; color:#5F5A50; line-height:1.6; letter-spacing:1px; }
+  .foot b { color:#17181C; font-weight:800; }
+</style>
+</head>
+<body>
+  <div class="stripe"></div>
+
+  <div class="top">
+    <div><b>阿麦的职场笔记</b>　<span class="acc">/</span>　下班后 · 周末账本</div>
+    <div class="mono">NO.03 · 2026.12</div>
+  </div>
+
+  <div class="head">
+    <div class="kicker">周末 30 分钟 · 一部手机</div>
+    <h1>闲置别扔<br>挂二手<span class="acc">回血</span></h1>
+    <div class="sub">今晚照着时间走，<b>先挂 3 件试试水。</b></div>
+  </div>
+
+  <div class="list">
+    <div class="rail"></div>
+    <div class="step">
+      <div class="clock">0–10<small>分钟</small></div>
+      <div class="name">拍照<small>自然光 + 白墙</small></div>
+      <div class="desc">平铺拍 <b>3 张</b>就够：正面、细节、瑕疵，别修图别套滤镜。</div>
+    </div>
+    <div class="step">
+      <div class="clock">10–15<small>分钟</small></div>
+      <div class="name">定价<small>搜同款在售</small></div>
+      <div class="desc">搜同款现价，挂 <b>5–6 折</b>；留 20 块砍价空间，心里有底。</div>
+    </div>
+    <div class="step">
+      <div class="clock">15–25<small>分钟</small></div>
+      <div class="name">写描述<small>瑕疵写前头</small></div>
+      <div class="desc">成色、用了多久、<b>瑕疵拍清楚写明白</b>，省得后面来回扯皮。</div>
+    </div>
+    <div class="step">
+      <div class="clock">25–30<small>分钟</small></div>
+      <div class="name">先挂 3 件<small>别清空</small></div>
+      <div class="desc">别一口气全挂，<b>容易后悔</b>；同城自提最省运费。</div>
+    </div>
+    <div class="note">回血的钱别顺手花掉，<b>转进那张不绑支付的卡</b>，才算真的赚到。</div>
+  </div>
+
+  <div class="bottom">
+    <div class="ask">
+      你卖过二手吗？
+      <div class="opts"><b>A</b> 卖过赚了　<b>B</b> 卖过亏了　<b>C</b> 想卖没动　<b>D</b> 不卖</div>
+    </div>
+    <div class="foot">存下来，周末清柜子前翻<br><b>先挂三件 · 阿麦</b></div>
+  </div>
+</body>
+</html>

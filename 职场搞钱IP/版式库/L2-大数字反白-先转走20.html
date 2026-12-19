@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>L2 大数字反白 · 先转走 20%</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background:#17181C; color:#F5EDE0; font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+         padding:56px 72px 44px; position:relative; overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .mono { font-family:'SF Mono','Menlo',monospace; }
+  .glow { position:absolute; right:-220px; top:-180px; width:760px; height:760px; border-radius:50%;
+          background:radial-gradient(circle at 50% 50%, rgba(226,84,44,.42), rgba(226,84,44,0) 68%); pointer-events:none; }
+  .top { position:relative; display:flex; justify-content:space-between; align-items:baseline; font-size:22px; letter-spacing:2px; color:#B9B0A2; padding-bottom:18px; border-bottom:2px solid #F5EDE0; }
+  .top b { color:#F5EDE0; font-weight:800; letter-spacing:3px; }
+  .top .acc { color:#FF8A5C; }
+
+  .hero { position:relative; margin-top:34px; }
+  .kicker { display:inline-block; background:#E2542C; color:#F5EDE0; font-size:23px; font-weight:700; letter-spacing:3px; padding:7px 17px; }
+  .bignum { margin-top:10px; font-family:'SF Mono','Menlo',monospace; font-weight:700; font-size:330px; line-height:.95; letter-spacing:-16px; color:#FF8A5C; }
+  .bignum span { font-size:150px; letter-spacing:-4px; margin-left:8px; color:#F5EDE0; }
+  .lead { margin-top:8px; font-size:56px; font-weight:900; line-height:1.2; letter-spacing:-1px; }
+  .lead em { font-style:normal; color:#FF8A5C; }
+  .sub { margin-top:14px; font-size:28px; color:#B9B0A2; line-height:1.45; }
+
+  .list { margin-top:30px; }
+  .item { display:flex; align-items:baseline; gap:24px; padding:19px 0 17px; border-top:1px solid rgba(245,237,224,.22); }
+  .item:last-child { border-bottom:1px solid rgba(245,237,224,.22); }
+  .num { width:62px; flex:none; font-family:'SF Mono','Menlo',monospace; font-size:26px; font-weight:700; color:#FF8A5C; }
+  .body { flex:1; }
+  .name { font-size:34px; font-weight:800; letter-spacing:.5px; }
+  .desc { margin-top:4px; font-size:24px; color:#C9C1B4; line-height:1.4; }
+  .desc b { color:#F5EDE0; font-weight:800; }
+
+  .bottom { margin-top:auto; padding-top:20px; border-top:2px solid #F5EDE0; display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:28px; font-weight:800; }
+  .ask .opts { margin-top:10px; font-size:25px; font-weight:500; color:#B9B0A2; letter-spacing:.5px; }
+  .ask .opts b { color:#FF8A5C; font-weight:800; }
+  .foot { text-align:right; font-size:20px; color:#B9B0A2; line-height:1.6; letter-spacing:1px; }
+  .foot b { color:#F5EDE0; font-weight:800; }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+
+  <div class="top">
+    <div><b>阿麦的职场笔记</b>　<span class="acc">/</span>　下班后</div>
+    <div class="mono">NO.02 · 2026.12</div>
+  </div>
+
+  <div class="hero">
+    <div class="kicker">工资到账当天做</div>
+    <div class="bignum">20<span>%</span></div>
+    <div class="lead">到账先转走这一份，<br><em>剩下的才是能花的。</em></div>
+    <div class="sub">我坚持 8 个月的办法：不靠自律，靠「看不见」。</div>
+  </div>
+
+  <div class="list">
+    <div class="item">
+      <div class="num">01</div>
+      <div class="body">
+        <div class="name">先转走的那份</div>
+        <div class="desc">发工资当天转到<b>另一张卡</b>，不绑支付，看不见才存得住。</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="num">02</div>
+      <div class="body">
+        <div class="name">固定支出单独放</div>
+        <div class="desc">房租、水电、话费放一个账户，<b>剩下的才是吃饭钱</b>。</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="num">03</div>
+      <div class="body">
+        <div class="name">应急金慢慢攒</div>
+        <div class="desc">攒够 <b>3–6 个月开支</b>，放随时能取的地方，别拿去赌收益。</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="num">04</div>
+      <div class="body">
+        <div class="name">记账只记大额</div>
+        <div class="desc">只记 <b>200 元以上</b>的，小钱别耗神，记满一个月就停不下来。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="ask">
+      你是先花后存，还是先存后花？
+      <div class="opts"><b>A</b> 先花后存　<b>B</b> 先存后花　<b>C</b> 从没想过</div>
+    </div>
+    <div class="foot">存下来，下个月发工资那天翻<br><b>先转一次 · 阿麦</b></div>
+  </div>
+</body>
+</html>

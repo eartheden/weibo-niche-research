@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>L1 对话气泡 · 周末在吗</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background:#F5EDE0; color:#17181C; font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+         padding:56px 72px 44px; position:relative; overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .mono { font-family:'SF Mono','Menlo',monospace; }
+  .top { display:flex; justify-content:space-between; align-items:baseline; font-size:22px; letter-spacing:2px; color:#5F5A50; padding-bottom:18px; border-bottom:2px solid #17181C; }
+  .top b { color:#17181C; font-weight:800; letter-spacing:3px; }
+  .top .acc { color:#E2542C; }
+  .kicker { margin-top:30px; align-self:flex-start; font-family:'SF Mono','Menlo',monospace; font-size:22px; font-weight:700; letter-spacing:2px; color:#E2542C; }
+  h1 { margin-top:12px; font-size:84px; line-height:1.08; font-weight:900; letter-spacing:-2px; }
+  h1 .acc { color:#E2542C; }
+  .list { margin-top:24px; }
+
+  .row { display:flex; gap:20px; margin-bottom:15px; align-items:flex-end; }
+  .row.me { justify-content:flex-end; }
+  .who { flex:none; width:64px; height:64px; border-radius:50%; background:#17181C; color:#F5EDE0; font-size:22px; font-weight:800;
+         display:flex; align-items:center; justify-content:center; letter-spacing:0; }
+  .row.me .who { background:#E2542C; color:#F5EDE0; order:2; }
+  .stack { max-width:720px; }
+  .meta { font-family:'SF Mono','Menlo',monospace; font-size:19px; color:#7A7266; letter-spacing:1px; margin-bottom:6px; }
+  .row.me .meta { text-align:right; }
+  .bubble { font-size:31px; line-height:1.45; font-weight:600; padding:22px 28px; border:2px solid #17181C; border-radius:22px; background:#FFF9EF; border-bottom-left-radius:6px; }
+  .row.me .bubble { background:#17181C; color:#F5EDE0; border-color:#17181C; border-bottom-left-radius:22px; border-bottom-right-radius:6px; }
+  .row.me .bubble b { color:#FF8A5C; font-weight:800; }
+  .bad { font-size:23px; color:#8A8377; margin:0 0 15px 84px; }
+  .bad s { color:#17181C; text-decoration:line-through; text-decoration-color:#E2542C; text-decoration-thickness:3px; font-weight:700; }
+
+  .rule { margin-top:6px; padding:20px 26px; background:#17181C; color:#F5EDE0; display:flex; gap:18px; align-items:baseline; }
+  .rule .k { font-family:'SF Mono','Menlo',monospace; color:#FF8A5C; font-size:20px; letter-spacing:2px; font-weight:700; white-space:nowrap; }
+  .rule .v { font-size:25px; line-height:1.5; font-weight:500; }
+
+  .bottom { margin-top:auto; padding-top:18px; border-top:2px solid #17181C; display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:28px; font-weight:800; }
+  .ask .opts { margin-top:10px; font-size:25px; font-weight:500; color:#5F5A50; letter-spacing:.5px; }
+  .ask .opts b { color:#E2542C; font-weight:800; }
+  .foot { text-align:right; font-size:20px; color:#5F5A50; line-height:1.6; letter-spacing:1px; }
+  .foot b { color:#17181C; font-weight:800; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div><b>阿麦的职场笔记</b>　<span class="acc">/</span>　办公室生存 · 周末嘴替</div>
+    <div class="mono">NO.01 · 2026.12</div>
+  </div>
+
+  <div class="kicker">周日 21:47 · 手机响了</div>
+  <h1>领导周末发<br>「在吗」，别只回<br><span class="acc">「在」</span></h1>
+
+  <div class="list">
+    <div class="row">
+      <div class="who">领</div>
+      <div class="stack">
+        <div class="meta">领导 · 21:47</div>
+        <div class="bubble">在吗？</div>
+      </div>
+    </div>
+    <div class="bad">✕ 别只回<s>「在」</s>——秒回一个字，等于把整个周末交出去</div>
+
+    <div class="row me">
+      <div class="who">麦</div>
+      <div class="stack">
+        <div class="meta">阿麦 · 21:49</div>
+        <div class="bubble">在的，是什么事？<b>急的话我现在看，不急我周一早上第一件事回你。</b></div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="who">领</div>
+      <div class="stack">
+        <div class="meta">领导 · 21:50</div>
+        <div class="bubble">有个表要改一下。</div>
+      </div>
+    </div>
+    <div class="row me">
+      <div class="who">麦</div>
+      <div class="stack">
+        <div class="meta">阿麦 · 21:51</div>
+        <div class="bubble">好，<b>我大概 9 点前把完整的发你</b>，今晚就先到这儿。</div>
+      </div>
+    </div>
+
+    <div class="rule">
+      <div class="k">记住</div>
+      <div class="v">不先答「在」，先问什么事；<b>给时间点，不给态度</b>；回完放下手机。</div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="ask">
+      周末你最怕看到谁的消息？
+      <div class="opts"><b>A</b> 领导　<b>B</b> 同事　<b>C</b> 客户　<b>D</b> 工作群</div>
+    </div>
+    <div class="foot">存下来，下次周末微信响<br><b>照着回 · 阿麦</b></div>
+  </div>
+</body>
+</html>
