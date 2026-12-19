@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>年底花30分钟关掉自动续费</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body {
+    background:#F5EDE0; color:#17181C;
+    font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+    padding:56px 72px 46px; position:relative; overflow:hidden;
+    display:flex; flex-direction:column;
+    -webkit-font-smoothing:antialiased;
+  }
+  .grid { position:absolute; inset:0;
+    background-image:
+      linear-gradient(rgba(23,24,28,.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(23,24,28,.04) 1px, transparent 1px);
+    background-size:54px 54px; pointer-events:none; }
+  .mono { font-family:'SF Mono','Menlo',monospace; }
+  .top { position:relative; z-index:1; display:flex; justify-content:space-between; align-items:baseline;
+         font-size:22px; letter-spacing:2px; color:#5F5A50; padding-bottom:20px; border-bottom:2px solid #17181C; }
+  .top b { color:#17181C; font-weight:800; letter-spacing:3px; }
+  .top .acc { color:#E2542C; }
+  .kicker { position:relative; z-index:1; margin-top:32px; align-self:flex-start;
+            background:#E2542C; color:#F5EDE0; font-size:23px; font-weight:700; letter-spacing:3px; padding:7px 17px; }
+  h1 { position:relative; z-index:1; margin-top:18px; font-size:110px; line-height:1.05; font-weight:900; letter-spacing:-3px; }
+  h1 .acc { color:#E2542C; }
+  .sub { position:relative; z-index:1; margin-top:14px; font-size:29px; color:#5F5A50; letter-spacing:.5px; }
+  .sub b { color:#17181C; font-weight:700; }
+
+  .list { position:relative; z-index:1; margin-top:16px; margin-bottom:18px; }
+  .item { display:flex; align-items:flex-start; gap:24px; padding:16px 0 15px; border-top:1px solid rgba(23,24,28,.22); }
+  .item:last-child { border-bottom:1px solid rgba(23,24,28,.22); }
+  .num { width:74px; flex:none; font-family:'SF Mono','Menlo',monospace; font-size:42px; font-weight:700; color:#E2542C; line-height:1.1; letter-spacing:-1px; }
+  .body { flex:1; min-width:0; }
+  .name { font-size:35px; font-weight:800; letter-spacing:.5px; display:flex; align-items:baseline; gap:14px; }
+  .name small { font-family:'SF Mono','Menlo',monospace; font-size:20px; font-weight:600; color:#E2542C; letter-spacing:1px; }
+  .desc { margin-top:5px; font-size:24px; line-height:1.4; color:#3B3A36; }
+  .desc b { color:#17181C; font-weight:800; }
+
+  .bottom { position:relative; z-index:1; margin-top:auto; padding-top:20px; border-top:2px solid #17181C;
+            display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:28px; font-weight:800; }
+  .ask .opts { margin-top:10px; font-size:25px; font-weight:500; color:#5F5A50; letter-spacing:.5px; }
+  .ask .opts b { color:#E2542C; font-weight:800; }
+  .foot { text-align:right; font-size:20px; color:#5F5A50; line-height:1.6; letter-spacing:1px; }
+  .foot b { color:#17181C; font-weight:800; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+
+  <div class="top">
+    <div><b>阿麦的职场笔记</b>　<span class="acc">/</span>　下班后 · 周末账本</div>
+    <div class="mono">NO.01 · 2026.12</div>
+  </div>
+
+  <div class="kicker">周末 30 分钟清理</div>
+
+  <h1>年底花<span class="acc">30</span>分钟<br>关掉自动续费</h1>
+
+  <div class="sub">每月十几块地扣，<b>一年就是几百块。</b></div>
+
+  <div class="list">
+    <div class="item">
+      <div class="num">01</div>
+      <div class="body">
+        <div class="name">微信<small>自动续费</small></div>
+        <div class="desc">我 → 服务 → 钱包 → 支付设置 → <b>自动续费</b>，逐个点进去看。</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="num">02</div>
+      <div class="body">
+        <div class="name">支付宝<small>免密支付</small></div>
+        <div class="desc">我的 → 设置 → 支付设置 → <b>免密支付/自动扣款</b>，挨个核对。</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="num">03</div>
+      <div class="body">
+        <div class="name">iPhone 订阅<small>设置里</small></div>
+        <div class="desc">设置 → Apple 账户 → <b>订阅</b>；安卓去应用商店的订阅管理。</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="num">04</div>
+      <div class="body">
+        <div class="name">判断标准<small>3 个月</small></div>
+        <div class="desc"><b>3 个月没打开过</b>的，直接关；犹豫的先去用一次再决定。</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="num">05</div>
+      <div class="body">
+        <div class="name">关完对账单<small>下月核对</small></div>
+        <div class="desc">关完截个图，<b>下月账单出来对一遍</b>，看还漏了哪一笔。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="ask">
+      你被哪个自动续费扣过？
+      <div class="opts"><b>A</b> 视频会员　<b>B</b> 音乐/云盘　<b>C</b> 外卖会员　<b>D</b> 没查过</div>
+    </div>
+    <div class="foot">存下来，年底扣费前翻出来<br><b>清一遍 · 阿麦</b></div>
+  </div>
+</body>
+</html>
