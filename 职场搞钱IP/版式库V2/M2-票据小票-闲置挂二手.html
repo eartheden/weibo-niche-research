@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>M2 票据小票 · 闲置挂二手</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background:#C9BBA2; color:#17181C; font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+         padding:42px 62px 34px; position:relative; overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .mono { font-family:'SF Mono','Menlo',monospace; }
+  .sheet { background:#FFFBF2; padding:46px 56px 38px; margin-top:auto; margin-bottom:auto; box-shadow:0 16px 36px rgba(23,24,28,.22); transform:rotate(-1.1deg); }
+  .rhead { text-align:center; }
+  .rhead .b { font-family:'SF Mono','Menlo',monospace; font-size:22px; font-weight:700; letter-spacing:5px; }
+  .rhead .s { font-family:'SF Mono','Menlo',monospace; font-size:17px; color:#7A7266; letter-spacing:1px; margin-top:8px; }
+  .dash { border-top:2px dashed #17181C; margin:18px 0; opacity:.65; }
+  h1 { font-size:80px; line-height:1.1; font-weight:900; letter-spacing:-1px; margin-top:4px; }
+  h1 .acc { color:#E2542C; }
+  .sub { font-size:23px; color:#5F5A50; margin-top:12px; line-height:1.5; }
+  .list { margin-top:20px; }
+  .item { display:flex; align-items:baseline; padding:15px 0; font-size:25px; line-height:1.4; }
+  .item .no { flex:none; width:42px; font-family:'SF Mono','Menlo',monospace; font-size:20px; font-weight:700; color:#E2542C; }
+  .item .t { flex:none; font-weight:700; }
+  .item .dots { flex:1; border-bottom:2px dotted #A79D8E; margin:0 12px; transform:translateY(-7px); }
+  .item .v { flex:none; font-family:'SF Mono','Menlo',monospace; font-weight:700; font-size:20px; }
+  .item .v.acc { color:#E2542C; }
+  .item .d { display:block; }
+  .total { display:flex; justify-content:space-between; align-items:baseline; border-top:3px solid #17181C; margin-top:12px; padding-top:16px; }
+  .total .l { font-size:21px; font-weight:700; letter-spacing:1px; }
+  .total .l small { display:block; font-weight:500; font-size:17px; color:#7A7266; margin-top:4px; letter-spacing:0; }
+  .total .r { text-align:right; }
+  .total .r .big { font-family:'SF Mono','Menlo',monospace; font-size:54px; font-weight:800; color:#E2542C; letter-spacing:-1px; }
+  .total .r .u { font-size:18px; color:#5F5A50; }
+  .stamp-row { display:flex; justify-content:flex-end; margin-top:12px; }
+  .stamp { width:104px; height:104px; border:4px solid #E2542C; border-radius:50%; color:#E2542C; display:flex; flex-direction:column; align-items:center; justify-content:center;
+           font-weight:900; font-size:22px; line-height:1.25; letter-spacing:2px; transform:rotate(9deg); opacity:.92; }
+  .stamp small { font-size:13px; font-family:'SF Mono','Menlo',monospace; letter-spacing:1px; margin-top:2px; }
+  .bottom { margin-top:0; padding-top:16px; display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:25px; font-weight:800; color:#17181C; }
+  .opts { margin-top:8px; font-size:22px; color:#3A342C; }
+  .opts b { color:#E2542C; }
+  .foot { text-align:right; font-size:19px; color:#3A342C; line-height:1.6; font-weight:600; }
+  .foot b { color:#17181C; font-weight:900; }
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="rhead">
+      <div class="b">阿麦的职场笔记</div>
+      <div class="s">下班后 · 周末账本　　NO.03 · 2026.12</div>
+    </div>
+    <div class="dash"></div>
+    <h1>周末清闲置<br><span class="acc">回血小票</span></h1>
+    <div class="sub">不用拍大片、不用囤一堆，先挂 3 件试试水。</div>
+
+    <div class="list">
+      <div class="item"><div class="no">01</div><div class="t">拍照</div><div class="dots"></div><div class="v">自然光 + 白墙</div></div>
+      <div class="item"><div class="no">02</div><div class="t">定价</div><div class="dots"></div><div class="v acc">同款 5–6 折</div></div>
+      <div class="item"><div class="no">03</div><div class="t">瑕疵写明白</div><div class="dots"></div><div class="v">少扯皮</div></div>
+      <div class="item"><div class="no">04</div><div class="t">先挂 3 件</div><div class="dots"></div><div class="v">别一次清空</div></div>
+      <div class="item"><div class="no">05</div><div class="t">同城自提</div><div class="dots"></div><div class="v acc">省运费</div></div>
+      <div class="total">
+        <div class="l">本次投入合计<small>约 30 分钟 · 一部手机</small></div>
+        <div class="r"><div class="big">1 笔回血</div><div class="u">够抵一顿饭就值</div></div>
+      </div>
+      <div class="stamp-row">
+        <div class="stamp">阿麦<small>已核过</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="ask">
+      你卖过二手吗？
+      <div class="opts"><b>A</b> 卖过赚了　<b>B</b> 卖过亏了　<b>C</b> 想卖没动　<b>D</b> 不卖</div>
+    </div>
+    <div class="foot">撕下来存好，周末照着挂<br><b>先挂 3 件 · 阿麦</b></div>
+  </div>
+</body>
+</html>

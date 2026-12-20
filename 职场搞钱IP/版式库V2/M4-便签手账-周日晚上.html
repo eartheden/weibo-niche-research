@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>M4 便签手账 · 周日晚上</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background-color:#FBF6E8;
+         background-image:linear-gradient(rgba(23,24,28,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(23,24,28,.055) 1px, transparent 1px);
+         background-size:34px 34px; color:#17181C;
+         font-family:'Kaiti SC','STKaiti','KaiTi','PingFang SC',cursive;
+         padding:48px 56px 38px; position:relative; overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .sans { font-family:'PingFang SC','Hiragino Sans GB',Arial,sans-serif; }
+  .mono { font-family:'SF Mono','Menlo',monospace; }
+  .top { display:flex; justify-content:space-between; align-items:center; }
+  .tag { background:#17181C; color:#F5EDE0; padding:9px 16px; font-family:'PingFang SC','Hiragino Sans GB',Arial,sans-serif; font-size:18px; font-weight:800; letter-spacing:2px; }
+  .no { font-family:'SF Mono','Menlo',monospace; font-size:19px; color:#5F5A50; letter-spacing:1px; }
+  .title-note { position:relative; align-self:flex-start; background:#FFFDF6; padding:32px 42px 26px; margin-top:42px; box-shadow:7px 9px 0 rgba(23,24,28,.13); transform:rotate(-1.3deg); border-left:12px solid #E2542C; }
+  .title-note::before { content:""; position:absolute; top:-15px; left:50%; width:128px; height:30px; background:rgba(226,84,44,.5); transform:translateX(-50%) rotate(2deg); }
+  .kick { font-family:'SF Mono','Menlo',monospace; font-size:18px; color:#7A7266; letter-spacing:1px; margin-bottom:8px; }
+  h1 { font-size:82px; line-height:1.16; font-weight:900; letter-spacing:0; }
+  h1 .acc { color:#E2542C; }
+  h1 .mark { background:linear-gradient(transparent 58%, #FFD36A 58%); padding:0 4px; }
+  .list { margin-top:32px; display:flex; flex-direction:column; }
+  .note { position:relative; padding:25px 32px 23px; margin-bottom:24px; box-shadow:6px 8px 0 rgba(23,24,28,.12); }
+  .note::before { content:""; position:absolute; top:-13px; right:30px; width:90px; height:24px; background:rgba(255,253,246,.72); border-left:1px dashed rgba(23,24,28,.2); border-right:1px dashed rgba(23,24,28,.2); transform:rotate(3deg); }
+  .note .h { font-size:36px; font-weight:900; display:flex; align-items:baseline; gap:12px; }
+  .note .h .n { font-family:'SF Mono','Menlo',monospace; font-size:21px; letter-spacing:0; }
+  .note .d { font-size:26px; color:#3A342C; margin-top:4px; line-height:1.45; }
+  .n1 { background:#FFE6A6; transform:rotate(-.9deg); width:88%; }
+  .n2 { background:#FFFDF6; transform:rotate(.9deg); width:88%; margin-left:auto; }
+  .n3 { background:#E2542C; color:#F5EDE0; transform:rotate(-.5deg); width:84%; }
+  .n3 .d { color:#FCE7DA; }
+  .n3 .h .n { color:#17181C; }
+  .n4 { background:#FFFDF6; transform:rotate(-.7deg); width:72%; margin-left:auto; margin-bottom:0; }
+  .bottom { margin-top:auto; padding-top:14px; display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:28px; font-weight:900; }
+  .opts { margin-top:8px; font-size:23px; font-family:'PingFang SC','Hiragino Sans GB',Arial,sans-serif; font-weight:600; color:#3A342C; }
+  .opts b { color:#E2542C; }
+  .foot { text-align:right; font-size:21px; color:#5F5A50; line-height:1.55; }
+  .foot b { color:#17181C; font-weight:900; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="tag">阿麦的职场笔记 · 周末嘴替</div>
+    <div class="no">NO.04 · 2026.12</div>
+  </div>
+
+  <div class="title-note">
+    <div class="kick">周日 21:30 · 沙发 · 手机还亮着</div>
+    <h1>周日晚上<br><span class="mark">别硬扛</span>，先干<span class="acc">2 小时</span></h1>
+  </div>
+
+  <div class="list">
+    <div class="note n1">
+      <div class="h"><span class="n">01</span>只写 3 件事</div>
+      <div class="d">周一必须先做的，多一件都不写。</div>
+    </div>
+    <div class="note n2">
+      <div class="h"><span class="n">02</span>最不想干的放第一个</div>
+      <div class="d">早上先干掉它，剩下一整天都轻松。</div>
+    </div>
+    <div class="note n3">
+      <div class="h"><span class="n">03</span>关掉工作群提醒</div>
+      <div class="d">今晚只备明天的衣服和早饭，明天 9 点再看。</div>
+    </div>
+    <div class="note n4">
+      <div class="h"><span class="n">04</span>别想整周</div>
+      <div class="d">只想周一前 2 小时，过了再说。</div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="ask">
+      你周日几点开始焦虑？
+      <div class="opts"><b>A</b> 中午　<b>B</b> 晚上　<b>C</b> 周一早上　<b>D</b> 不焦虑</div>
+    </div>
+    <div class="foot">存下来，周日晚翻出来<br><b>先干 2 小时 · 阿麦</b></div>
+  </div>
+</body>
+</html>
