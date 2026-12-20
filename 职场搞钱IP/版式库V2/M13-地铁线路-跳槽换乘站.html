@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>M13 地铁线路 · 跳槽换乘站</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background:#EFE6D6; color:#17181C; font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+         padding:52px 66px 42px; overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .top { display:flex; justify-content:space-between; align-items:center; font-size:20px; letter-spacing:2px; color:#5F5A50; }
+  .top .brand { font-weight:900; color:#17181C; letter-spacing:3px; }
+  .kicker { margin-top:24px; font-family:'SF Mono','Menlo',monospace; font-size:20px; font-weight:700; letter-spacing:2px; color:#E2542C; }
+  h1 { margin-top:10px; font-size:74px; line-height:1.18; font-weight:900; letter-spacing:-1px; }
+  h1 .hl { color:#E2542C; }
+  .map { margin-top:auto; margin-bottom:auto; position:relative; display:flex; flex-direction:column; padding-bottom:20px; }
+  .line { position:absolute; left:36px; top:26px; width:8px; height:calc(100% - 46px); background:#E2542C; border-radius:4px; }
+  .line::after { content:''; position:absolute; left:-11px; bottom:-22px; width:30px; height:30px; border-radius:50%; background:#E2542C; }
+  .list { position:relative; margin-top:auto; margin-bottom:auto; display:flex; flex-direction:column; gap:34px; padding-left:104px; }
+  .stop { position:relative; }
+  .stop::before { content:''; position:absolute; left:-82px; top:8px; width:32px; height:32px; border-radius:50%; background:#FFFDF6; border:8px solid #E2542C; }
+  .stop.key::before { background:#E2542C; border-color:#17181C; }
+  .stop .tag { font-family:'SF Mono','Menlo',monospace; font-size:19px; font-weight:700; color:#E2542C; letter-spacing:1px; }
+  .stop h3 { margin-top:2px; font-size:38px; font-weight:900; line-height:1.2; }
+  .stop p { margin-top:4px; font-size:25px; line-height:1.5; color:#5F5A50; }
+  .bottom { margin-top:auto; padding-top:20px; border-top:2px solid #17181C; display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:26px; font-weight:900; }
+  .opts { margin-top:8px; font-size:23px; color:#5F5A50; }
+  .opts b { color:#E2542C; }
+  .foot { text-align:right; font-size:19px; color:#8F8778; line-height:1.6; }
+</style>
+</head>
+<body>
+  <div class="top"><div class="brand">阿麦的职场笔记</div><div>跳槽指南</div></div>
+  <div class="kicker">NO.13 · 2026.12</div>
+  <h1>跳槽是条换乘线，<br>别在<span class="hl">「谈薪」站</span>提前下车</h1>
+  <div class="map">
+    <div class="line"></div>
+    <div class="list">
+      <div class="stop"><div class="tag">STATION 01</div><h3>现岗站</h3><p>先攒作品和数字：做成了什么、省了多少钱</p></div>
+      <div class="stop"><div class="tag">STATION 02</div><h3>投递站</h3><p>先面 2 家不想去的练手，把状态找回来</p></div>
+      <div class="stop key"><div class="tag">STATION 03</div><h3>谈薪站</h3><p>别先报数字，先问岗位预算区间，再给区间</p></div>
+      <div class="stop"><div class="tag">STATION 04</div><h3>入职站</h3><p>书面 offer 到手再提离职，口头一律不算</p></div>
+    </div>
+  </div>
+  <div class="bottom">
+    <div>
+      <div class="ask">你换工作时最慌哪一站？</div>
+      <div class="opts">A 投递没回音  <b>B</b> 谈薪张不开嘴  C 提离职  D 试用期</div>
+    </div>
+    <div class="foot">换乘别坐过站<br>阿麦</div>
+  </div>
+</body>
+</html>

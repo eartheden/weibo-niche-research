@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>M10 价签 · 时薪换算</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background:#EFE5D2; color:#17181C; font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+         padding:50px 66px 44px; overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .top { display:flex; justify-content:space-between; align-items:center; font-size:20px; letter-spacing:2px; color:#5F5A50; }
+  .top .brand { font-weight:900; color:#17181C; letter-spacing:3px; }
+  .kicker { margin-top:22px; font-family:'SF Mono','Menlo',monospace; font-size:20px; font-weight:700; letter-spacing:2px; color:#E2542C; }
+  h1 { margin-top:10px; font-size:70px; line-height:1.2; font-weight:900; letter-spacing:-1px; }
+  h1 .hl { color:#E2542C; }
+  .tagwrap { margin-top:34px; position:relative; background:#FFFDF6; border:6px solid #17181C; border-radius:22px; padding:34px 38px 30px; box-shadow:14px 14px 0 #17181C; }
+  .tagwrap::before { content:''; position:absolute; top:26px; right:-6px; bottom:26px; width:6px; background:repeating-linear-gradient(#17181C 0 10px, transparent 10px 20px); opacity:.35; }
+  .tagwrap .lab { font-family:'SF Mono','Menlo',monospace; font-size:23px; letter-spacing:2px; color:#5F5A50; }
+  .price { display:flex; align-items:baseline; gap:12px; margin-top:4px; }
+  .price .cur { font-size:62px; font-weight:900; color:#E2542C; }
+  .price .big { font-family:'SF Mono','Menlo',monospace; font-size:188px; font-weight:800; line-height:1; letter-spacing:-8px; }
+  .price .unit { font-size:44px; font-weight:900; color:#17181C; }
+  .burst { position:absolute; right:34px; top:24px; width:150px; height:150px; background:#E2542C; color:#F5EDE0; border-radius:50%; display:flex; align-items:center; justify-content:center; text-align:center;
+           font-size:28px; font-weight:900; line-height:1.2; transform:rotate(10deg); }
+  .calc { margin-top:22px; padding-top:18px; border-top:2px dashed #B8AE9E; font-size:26px; line-height:1.55; color:#3A3A3A; }
+  .calc b { color:#E2542C; }
+  .list { margin-top:auto; display:flex; flex-direction:column; gap:12px; }
+  .item { display:flex; align-items:baseline; gap:16px; font-size:27px; line-height:1.4; padding:0 4px; }
+  .item .k { flex:none; font-family:'SF Mono','Menlo',monospace; font-size:24px; font-weight:800; color:#E2542C; }
+  .bottom { margin-top:auto; background:#17181C; color:#F5EDE0; border-radius:16px; padding:22px 26px; display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:26px; font-weight:800; }
+  .opts { margin-top:8px; font-size:22px; color:#B8AE9E; }
+  .opts b { color:#FF7A4D; }
+  .foot { text-align:right; font-size:19px; color:#A9A092; line-height:1.6; }
+</style>
+</head>
+<body>
+  <div class="top"><div class="brand">阿麦的职场笔记</div><div>工资袋</div></div>
+  <div class="kicker">NO.10 · 2026.12</div>
+  <h1>月薪 8 千，<br>你的 <span class="hl">1 小时</span>到底值多少？</h1>
+  <div class="tagwrap">
+    <div class="burst">示例<br>数字</div>
+    <div class="lab">到手 ÷ 实际投入工时 =</div>
+    <div class="price"><span class="cur">¥</span><span class="big">31.6</span><span class="unit">/ 时</span></div>
+    <div class="calc">到手约 <b>6,300</b> 元 ÷ 22 天 ÷ 每天 9 小时（含通勤加班）= 约 <b>31.6 元</b>。按自己的数改一遍。</div>
+  </div>
+  <div class="list">
+    <div class="item"><div class="k">01</div><div>把「月薪」换成「时薪」，你才知道加班贵不贵</div></div>
+    <div class="item"><div class="k">02</div><div>同一份钱，工时越长，时薪越低，别只比总包</div></div>
+    <div class="item"><div class="k">03</div><div>算完再决定：是换工作，还是先把下班时间抢回来</div></div>
+  </div>
+  <div class="bottom">
+    <div>
+      <div class="ask">你算过自己的时薪吗？</div>
+      <div class="opts">A 算过，比想象低  <b>B</b> 没算过  C 不敢算  D 算完更想躺</div>
+    </div>
+    <div class="foot">拿计算器算一遍<br>阿麦</div>
+  </div>
+</body>
+</html>

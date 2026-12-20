@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>M6 聊天记录 · 领导半夜发文件</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background:#D9D0C0; font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+         overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .bar { background:#17181C; color:#F5EDE0; padding:26px 36px; display:flex; justify-content:space-between; align-items:center; }
+  .bar .t { font-size:30px; font-weight:800; letter-spacing:1px; }
+  .bar .t span { color:#A9A092; font-weight:500; margin-left:10px; font-size:25px; }
+  .bar .n { font-family:'SF Mono','Menlo',monospace; font-size:18px; color:#FF7A4D; letter-spacing:1px; text-align:right; line-height:1.5; }
+  .screen { flex:1; background:#EDE7DB; padding:20px 30px 14px; display:flex; flex-direction:column; }
+  .time { text-align:center; font-family:'SF Mono','Menlo',monospace; font-size:19px; color:#8F8778; margin-bottom:16px; }
+  .row { display:flex; gap:16px; margin-bottom:20px; align-items:flex-start; }
+  .row.me { flex-direction:row-reverse; }
+  .ava { flex:none; width:62px; height:62px; border-radius:50%; background:#17181C; color:#F5EDE0; display:flex; align-items:center; justify-content:center; font-size:26px; font-weight:800; }
+  .row.me .ava { background:#E2542C; }
+  .bub { max-width:760px; background:#FFFDF6; border-radius:22px; padding:18px 24px; font-size:29px; line-height:1.45; color:#17181C; box-shadow:0 2px 0 rgba(23,24,28,.08); }
+  .row.me .bub { background:#E2542C; color:#F5EDE0; }
+  .stamp { font-family:'SF Mono','Menlo',monospace; font-size:19px; color:#8F8778; text-align:right; margin-top:-12px; padding-right:8px; }
+  .typing { font-size:21px; color:#8F8778; padding-left:78px; margin-top:-8px; }
+  .list { margin-top:auto; background:#17181C; color:#F5EDE0; border-radius:18px; padding:22px 26px; }
+  .tip { font-size:26px; font-weight:800; color:#FF7A4D; margin-bottom:10px; }
+  .list p { font-size:24px; line-height:1.6; color:#E4DCCE; }
+  .list p b { color:#F5EDE0; }
+  .bottom { margin-top:auto; background:#FFFDF6; border:2px dashed #B8AE9E; border-radius:22px; padding:18px 24px; display:flex; justify-content:space-between; align-items:flex-end; gap:16px; }
+  .ask { font-size:26px; font-weight:800; color:#17181C; }
+  .opts { margin-top:6px; font-size:22px; color:#5F5A50; }
+  .opts b { color:#E2542C; }
+  .foot { text-align:right; font-size:18px; color:#8F8778; line-height:1.55; flex:none; }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <div class="t">项目组（5）<span>‹ 返回</span></div>
+    <div class="n">阿麦的职场笔记<br>NO.06 · 2026.12</div>
+  </div>
+  <div class="screen">
+    <div class="time">周六 23:41</div>
+    <div class="row">
+      <div class="ava">王</div>
+      <div class="bub">在吗？周末把这个方案改一下，就几页，很快。</div>
+    </div>
+    <div class="time">23:46</div>
+    <div class="row me">
+      <div class="ava">麦</div>
+      <div class="bub">收到，周一 9 点前给您。周末我不看手机，急事直接打电话。</div>
+    </div>
+    <div class="typing">对方正在输入…</div>
+    <div class="list">
+      <div class="tip">半夜急单 3 句回法</div>
+      <p>① 先接住<b>截止时间</b>，别先讲理由 ② 说清<b>哪天能交</b>，别硬说「马上」 ③ 留<b>紧急通道</b>，真急就打电</p>
+    </div>
+    <div class="bottom">
+      <div>
+        <div class="ask">周末你最怕看到谁的消息？</div>
+        <div class="opts">A 领导  B 同事  C 客户  <b>D</b> 工作群</div>
+      </div>
+      <div class="foot">截屏存下来<br>阿麦</div>
+    </div>
+  </div>
+</body>
+</html>

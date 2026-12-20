@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>M8 通勤时间轴 · 7点20到9点</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background:#FFFDF6; color:#17181C; font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+         padding:52px 66px 44px; overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .top { display:flex; justify-content:space-between; align-items:center; font-size:20px; letter-spacing:2px; color:#5F5A50; }
+  .top .brand { font-weight:900; color:#17181C; letter-spacing:3px; }
+  .kicker { margin-top:24px; display:flex; align-items:center; gap:12px; font-family:'SF Mono','Menlo',monospace; font-size:20px; font-weight:700; letter-spacing:2px; color:#E2542C; }
+  .kicker::before { content:''; width:34px; height:4px; background:#E2542C; }
+  h1 { margin-top:14px; font-size:78px; line-height:1.18; font-weight:900; letter-spacing:-1px; }
+  h1 .hl { color:#E2542C; }
+  .list { margin-top:auto; position:relative; position:relative; padding-left:196px; display:flex; flex-direction:column; gap:34px; }
+  .list::before { content:''; position:absolute; left:152px; top:14px; bottom:10px; width:6px; background:#E2542C; border-radius:3px; }
+  .node { position:relative; }
+  .node::before { content:''; position:absolute; left:-56px; top:10px; width:26px; height:26px; border-radius:50%; background:#FFFDF6; border:6px solid #E2542C; }
+  .node .tm { position:absolute; left:-196px; top:8px; width:116px; text-align:right; font-family:'SF Mono','Menlo',monospace; font-size:30px; font-weight:800; color:#17181C; }
+  .node h3 { font-size:36px; font-weight:900; line-height:1.25; }
+  .node p { margin-top:6px; font-size:26px; line-height:1.5; color:#5F5A50; }
+  .bottom { margin-top:auto; padding-top:22px; border-top:2px solid #17181C; display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:27px; font-weight:900; }
+  .opts { margin-top:8px; font-size:23px; color:#5F5A50; }
+  .opts b { color:#E2542C; }
+  .foot { text-align:right; font-size:19px; color:#8F8778; line-height:1.6; }
+</style>
+</head>
+<body>
+  <div class="top"><div class="brand">阿麦的职场笔记</div><div>办公室生存</div></div>
+  <div class="kicker">NO.08 · 2026.12</div>
+  <h1>7:20 到 9:00，<br>决定这天<span class="hl">被催还是主动</span></h1>
+  <div class="list">
+    <div class="node"><div class="tm">07:20</div><h3>出门</h3><p>地铁上听完 1 期行业播客，别刷短视频</p></div>
+    <div class="node"><div class="tm">07:50</div><h3>到工位</h3><p>先写 3 件今天必须干完的事，写到纸上</p></div>
+    <div class="node"><div class="tm">08:10</div><h3>最难那件</h3><p>先啃 45 分钟，关消息提醒，不回群</p></div>
+    <div class="node"><div class="tm">08:55</div><h3>站会</h3><p>只讲进度和卡点，1 分钟内说完</p></div>
+  </div>
+  <div class="bottom">
+    <div>
+      <div class="ask">你到工位第一件事是？</div>
+      <div class="opts">A 列今日清单  B 回消息  <b>C</b> 泡咖啡  D 刷手机缓缓</div>
+    </div>
+    <div class="foot">存手机壁纸<br>阿麦</div>
+  </div>
+</body>
+</html>

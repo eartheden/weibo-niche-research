@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>M14 决策树 · 该走还是该留</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1080px; height:1440px; }
+  body { background:#F5EDE0; color:#17181C; font-family:'PingFang SC','Hiragino Sans GB','Helvetica Neue',Arial,sans-serif;
+         padding:52px 66px 42px; overflow:hidden; display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
+  .top { display:flex; justify-content:space-between; align-items:center; font-size:20px; letter-spacing:2px; color:#5F5A50; }
+  .top .brand { font-weight:900; color:#17181C; letter-spacing:3px; }
+  .kicker { margin-top:22px; font-family:'SF Mono','Menlo',monospace; font-size:20px; font-weight:700; letter-spacing:2px; color:#E2542C; }
+  h1 { margin-top:10px; font-size:72px; line-height:1.18; font-weight:900; letter-spacing:-1px; }
+  h1 .hl { color:#E2542C; }
+  .flow { margin-top:auto; display:flex; flex-direction:column; align-items:center; }
+  .qbox { background:#17181C; color:#F5EDE0; border-radius:14px; padding:20px 30px; font-size:31px; font-weight:800; text-align:center; line-height:1.35; }
+  .arrow { font-family:'SF Mono','Menlo',monospace; font-size:30px; color:#8F8778; line-height:1; margin:10px 0; }
+  .list { width:100%; display:flex; flex-direction:column; gap:14px; }
+  .cond { display:flex; align-items:center; gap:16px; background:#FFFDF6; border:2px solid #17181C; border-radius:12px; padding:16px 22px; }
+  .cond .yn { flex:none; font-family:'SF Mono','Menlo',monospace; font-size:20px; font-weight:800; color:#E2542C; width:44px; }
+  .cond .txt { font-size:27px; line-height:1.4; font-weight:600; }
+  .outcomes { width:100%; display:flex; gap:16px; margin-top:20px; }
+  .oc { flex:1; border-radius:14px; padding:20px 22px; }
+  .oc .t { font-family:'SF Mono','Menlo',monospace; font-size:20px; font-weight:800; letter-spacing:1px; margin-bottom:8px; }
+  .oc .d { font-size:26px; line-height:1.45; font-weight:700; }
+  .oc.go { background:#E2542C; color:#F5EDE0; }
+  .oc.go .t { color:#17181C; }
+  .oc.stay { background:#17181C; color:#F5EDE0; }
+  .oc.stay .t { color:#FF7A4D; }
+  .bottom { margin-top:auto; padding-top:20px; border-top:2px solid #17181C; display:flex; justify-content:space-between; align-items:flex-end; }
+  .ask { font-size:26px; font-weight:900; }
+  .opts { margin-top:8px; font-size:23px; color:#5F5A50; }
+  .opts b { color:#E2542C; }
+  .foot { text-align:right; font-size:19px; color:#8F8778; line-height:1.6; }
+</style>
+</head>
+<body>
+  <div class="top"><div class="brand">阿麦的职场笔记</div><div>跳槽指南</div></div>
+  <div class="kicker">NO.14 · 2026.12</div>
+  <h1>这份工作，<br><span class="hl">该走</span>还是<span class="hl">该留</span>？</h1>
+  <div class="flow">
+    <div class="qbox">存款够你不上班撑 6 个月吗？</div>
+    <div class="arrow">↓ 是</div>
+    <div class="list">
+      <div class="cond"><div class="yn">Q1</div><div class="txt">两年没涨薪，还是岗位已经学不到新东西？</div></div>
+      <div class="cond"><div class="yn">Q2</div><div class="txt">投了 10 份简历，有没有拿到 2 个面试？</div></div>
+      <div class="cond"><div class="yn">Q3</div><div class="txt">想走，是因为事，还是因为人？</div></div>
+    </div>
+    <div class="outcomes">
+      <div class="oc go"><div class="t">→ 可以走</div><div class="d">存够钱 + 有面试 + 因事不走人，边干边找</div></div>
+      <div class="oc stay"><div class="t">→ 再等等</div><div class="d">存款不足 6 个月，先攒钱 + 改简历 + 投 10 家</div></div>
+    </div>
+  </div>
+  <div class="bottom">
+    <div>
+      <div class="ask">这几条你中了几条？</div>
+      <div class="opts">A 一条没中  <b>B</b> 中 1 条  C 中 2 条  D 全中</div>
+    </div>
+    <div class="foot">对号入座<br>阿麦</div>
+  </div>
+</body>
+</html>
