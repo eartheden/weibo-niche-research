@@ -80,6 +80,24 @@ NODE_PATH=... node wb.cjs posts 2
 ```
 最新一条正文应含今日标题关键词（或文案首句）；确认出现了才算发布成功。没出现 → 再等 5 秒重读 1 次；仍无 → 记录失败原因。
 
+## 第 5.5 步 · 生成竖版视频（cinetic-studio，每天必做，2026-12-21 起）
+
+把今天这条图文再做成一条 1080×1920 / 60fps 竖版短片（旁白 + 原创配乐 + 数据动效，约 30–35 秒）。流水线说明见 `视频流水线/README.md`，样例 `视频流水线/briefs/2026-12-21-工资袋NO.03-年终奖计税.json`。
+
+1. 按今天卡片/文案写 brief JSON 存到 `视频流水线/briefs/YYYY-MM-DD-<栏目><编号>-<短名>.json`：
+   - 场景顺序：`hook`（核心数字 + 结论横带）→ `panel` ×0–2（方案/明细/模板）→ `compare`（对比 + 怎么选）→ `outro`（金句 + 互动问题 + 落款）；按题型可少用 1–2 种，但场景数 3–5 个、总旁白 28–32 秒（≈115–135 字）。
+   - `narration` 数字写汉字（「三万六」「两千五百二」），画面文字照常用阿拉伯数字；数字/政策口径必须与当天卡片完全一致，示例数字标「示例」、政策注「以最新政策为准」。
+   - 片尾 `options` 必须与卡片 `.ask` 一致，`hint` 用卡片底部口令；`brand/column/no/month/footer` 照当天卡片。
+   - 颜色默认深墨 `#17181C` / 奶油 `#F5EDE0` / 焦橙 `#FF7A4D`（与 S1 同源）。
+2. 运行：
+   ```bash
+   cd /Users/liamwang/WorkBuddy/自媒体运营/视频流水线
+   python3 make_video.py "briefs/<brief>.json"
+   ```
+   产物：`视频流水线/out/YYYY-MM-DD/YYYY-MM-DD-<slug>.mp4` 与 `…-封面.png`（约 1 分钟渲染）。
+3. 自检：确认输出末尾出现 `finished`，文件 1080×1920 60fps；快速换题型时用 `--stills 1,3.6,11.9,26` 抽帧看图（无豆腐块/截断）。视频生成失败**不影响已发布的图文**，写日志并在回报里注明「视频未生成：<原因>」，不要为它重试发布。
+4. 视频只生成、不自动上传微博（wb.cjs 只发图文）；产物随第 7 步一起推 GitHub，用户在本地/平台手工发布。
+
 ## 第 6 步 · 落账（三处都要）
 
 1. `职场搞钱IP/发布记录.md`：末尾追加一行
@@ -103,10 +121,17 @@ cp /Users/liamwang/WorkBuddy/自媒体运营/职场搞钱IP/日更排期-2026-12
 cp /Users/liamwang/WorkBuddy/自媒体运营/职场搞钱IP/日更SOP.md 职场搞钱IP/日更SOP.md
 cp /Users/liamwang/WorkBuddy/自媒体运营/职场搞钱IP/卡片版式库与轮换规则.md 职场搞钱IP/卡片版式库与轮换规则.md
 cp -R /Users/liamwang/WorkBuddy/自媒体运营/职场搞钱IP/版式库 职场搞钱IP/
+# 视频流水线：脚本/说明/brief/成片/封面（不带 work 中间文件）
+mkdir -p 视频流水线/briefs 视频流水线/out/<YYYY-MM-DD>
+cp /Users/liamwang/WorkBuddy/自媒体运营/视频流水线/make_video.py 视频流水线/
+cp /Users/liamwang/WorkBuddy/自媒体运营/视频流水线/README.md 视频流水线/
+cp /Users/liamwang/WorkBuddy/自媒体运营/视频流水线/briefs/<今天的brief>.json 视频流水线/briefs/
+cp /Users/liamwang/WorkBuddy/自媒体运营/视频流水线/out/<YYYY-MM-DD>/<今天>.mp4 视频流水线/out/<YYYY-MM-DD>/
+cp /Users/liamwang/WorkBuddy/自媒体运营/视频流水线/out/<YYYY-MM-DD>/<今天>-封面.png 视频流水线/out/<YYYY-MM-DD>/
 git add -A && git -c user.name="eartheden" -c user.email="eartheden@users.noreply.github.com" commit -q -m "Daily: YYYY-MM-DD <栏目 编号> <标题>" && git push -q origin main
 ```
 - 克隆/推送失败只试 1 次，不阻塞；回报里注一句「GitHub 未同步：<原因>」。
-- 不要把 cookie、profile、备份 json 放进仓库。
+- 不要把 cookie、profile、备份 json、`work/` 中间文件放进仓库。
 
 ## 第 8 步 · 周日附加（仅周日做，做完不影响发布结论）
 
@@ -131,6 +156,7 @@ git add -A && git -c user.name="eartheden" -c user.email="eartheden@users.norepl
 - 当日产物：`职场搞钱IP/日更/YYYY-MM-DD-Lx-<栏目编号>-<短名>.html / .png / -文案.txt`（12-19 前旧产物无 Lx 前缀，视作 L0）
 - 版式库：`职场搞钱IP/版式库V2/M1–M20-*.html/.png`（S1–S20 二十套风格族模板，全部过量测与看图，复制改字），规则 `职场搞钱IP/卡片版式库与轮换规则.md` V2.1；`版式库/L1–L6` 与旧 L0 停用，仅作历史参考
 - 记录：`职场搞钱IP/发布记录.md`、`职场搞钱IP/日更排期-2026-12-19起.md`
+- 视频：`视频流水线/make_video.py`（cinetic-studio 流水线）、`视频流水线/briefs/YYYY-MM-DD-*.json`、产物 `视频流水线/out/YYYY-MM-DD/*.mp4` 与 `*-封面.png`；说明 `视频流水线/README.md`
 - 规则：`职场搞钱IP/职场搞钱IP定位与运营方法论-2026-12-17.md`
 - 工具：`weibo-auto/wb.cjs`（check/posts/post/delete）、`weibo-auto/render-card.cjs`、`weibo-auto/shot-profile.cjs`
 - 登录态：`/Users/liamwang/.weibo-profile-pw`（持久 profile，勿删、勿并发打开多个实例）
