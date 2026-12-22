@@ -45,7 +45,7 @@ python3 make_video.py "briefs/2026-12-21-工资袋NO.03-年终奖计税.json" --
 
 | kind | 用途 | 关键字段 |
 |---|---|---|
-| `hook` | 开场 3–5s 钩子：一个核心数字 + 一句冲突 + 橙色大横带砸出结论 | `kicker` `label` `big`（数字字符串）`unit` `line1` `accent`（大字数字）`accent_unit` `note` |
+| `hook` | 开场 3–5s 钩子：一个核心数字 + 一句冲突 + 橙色大横带砸出结论 | `kicker` `label` `big`（数字字符串）`unit` `line1` `prefix`（横带前缀，默认「多交 」）`accent`（大字）`accent_unit` `note` |
 | `panel` | 单个方案/明细面板：大数字滚动 + 3 行推导 + 结论条 | `chip` `win`(bool 是否橙色高亮) `sub` `num`（数字）`unit` `rows`（3 组 `[左,右]`）`row_at`（3 个 0–1 的旁白进度点，默认 `[0.10,0.44,0.80]`）`verdict` `note` |
 | `compare` | 两方对比：两条增长条 + 差额大字 + 两条决策规则 | `kicker` `title` `bars`（2 组 `{label,num,tone:"accent"|"fg"}`）`diff_num` `decisions`（2 组 `[条件,结论]`）`note` |
 | `outro` | 收束：两行金句 + 互动问题 + 2×2 选项 + 品牌落款 | `line1` `line2` `sub` `question` `options`（4 组 `[A,选项]`）`hint` |

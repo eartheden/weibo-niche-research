@@ -203,7 +203,7 @@ def scene_hook(P, c, T, dur, s, ctx, timing):
     if p > 0:
         c.save()
         c.translate(0, (1 - p) * 50)
-        num_s = f"{val:.1f}"
+        num_s = f"{val:.1f}".rstrip("0").rstrip(".") or "0"
         wnum = P.text(c, num_s, 84, 748, 300, 700, fg, p, "left", mono=True)
         P.text(c, s["unit"], 84 + wnum + 18, 748, 112, 600, acc, p)
         # 下划线生长
@@ -235,7 +235,7 @@ def scene_hook(P, c, T, dur, s, ctx, timing):
         c.scale(sc, sc)
         c.translate(-cx, -cy)
         a = min(1.0, p * 1.4)
-        segs = [("多交 ", 78, 600, False), (s["accent"], 176, 700, True), (" " + s["accent_unit"], 78, 600, False)]
+        segs = [(s.get("prefix", "多交 "), 78, 600, False), (s["accent"], 176, 700, True), (" " + s["accent_unit"], 78, 600, False)]
         total_w = sum(P.measure(x, sz, wt, mo) for x, sz, wt, mo in segs)
         x = cx - total_w / 2
         base = cy + 66
